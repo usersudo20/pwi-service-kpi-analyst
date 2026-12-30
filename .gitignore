@@ -1,0 +1,10 @@
+.venv/
+.streamlit/secrets.toml
+__pycache__/
+node_modules/
+outputs/
+*.log
+.env
+PWI Dashboard Synthetic Data.xlsx
+build_kpi_workbook.mjs
+data_gen.py
